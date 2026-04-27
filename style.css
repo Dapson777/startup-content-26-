@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+    font-family: "DM Sans" , sans-serif;
+    padding: 10px 20px !important;
+    margin-top: 20px !important;
+}
+
+h1{
+    color: #1E0E62 !important;
+}
+
+.text{
+    color: #15143966 !important;
+}
+
+
+.rounded-pill{
+    color: #1E0E62 !important;
+    border: 2px solid #EBEAED;
+    background-color: #ffff;
+    padding: 5px 30px !important;
+    margin-top: 40px;
+
+}
+
